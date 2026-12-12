@@ -1,0 +1,11 @@
+This application includes selected modules adapted from MiyoQian (MIT).
+Copyright (c) 2026 MiyoQian contributors
+https://github.com/Marchen-orz/MiyoQian/tree/4ebbbf1611da3d2276f32e369769a6ddb2ea65cd
+See MiyoQian.txt for the full license.
+
+Qt 6, PySide6 and Shiboken6 are used as dynamically linked libraries under
+LGPL version 3. You may replace them with compatible builds and reverse
+engineer this program to debug modifications to those libraries. No changes
+were made to the Qt libraries. The LGPL and GPL texts are included here.
+Qt source (v6.9.3) https://download.qt.io/archive/qt/6.9/6.9.3/single/
+Qt for Python (v6.9.3) https://code.qt.io/cgit/pyside/pyside-setup.git/tag/?h=v6.9.3

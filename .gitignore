@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.dat
+*.lock
+.preview/
+可手动删除-开发缓存及旧版/
+
+# Personal notes, credentials and local settings
+/版本与维护记录.md
+.env
+.env.*
+appearance.ini
+MiyousheDaily/
+*.log
+cookies*.json
+credentials*.json
+*.pem
+*.key
+*.pfx
+
+# Distribute compiled builds on the GitHub Releases page
+*.zip
+*.exe
+.pytest_cache/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini

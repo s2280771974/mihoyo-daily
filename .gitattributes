@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+# Keep the byte-level checksums valid in both clones and source archives.
+requirements-lock.txt -text whitespace=cr-at-eol
+SHA256-*.txt -text whitespace=cr-at-eol
